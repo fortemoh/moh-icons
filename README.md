@@ -2,7 +2,7 @@
 
 SVG icons for *Medal of Honor: Allied Assault* and its two expansions.
 
-Files are sorted by section: [`icons/`](icons) for the game icons, [`launcher/`](launcher) for the launcher icons, [`team/`](team) for the team icons, [`forte/`](forte) for the FORTE logo, [`weapons/`](weapons) and [`killfeed/`](killfeed) for the HUD's weapon pictures and kill feed icons, and [`logo/`](logo) for the logos, in [`original/`](logo/original), [`cinzel/`](logo/cinzel), [`wordmark/`](logo/wordmark), [`lockup/`](logo/lockup) and [`impact/`](logo/impact). The games' own icons and logo are in [`originals/`](originals), with the HUD pictures the weapons are drawn from, and the *Call of Duty* logos in [`comparison/`](comparison).
+Files are sorted by section: [`icons/`](icons) for the game icons, [`launcher/`](launcher) for the launcher icons, [`team/`](team) for the team icons, [`forte/`](forte) for the FORTE logo, [`discord/`](discord) for the Discord server icons, [`weapons/`](weapons) and [`killfeed/`](killfeed) for the HUD's weapon pictures and kill feed icons, and [`logo/`](logo) for the logos, in [`original/`](logo/original), [`cinzel/`](logo/cinzel), [`wordmark/`](logo/wordmark), [`lockup/`](logo/lockup) and [`impact/`](logo/impact). The games' own icons and logo are in [`originals/`](originals), with the HUD pictures the weapons are drawn from, and the *Call of Duty* logos in [`comparison/`](comparison).
 
 | Original&nbsp;design | New&nbsp;design | Alternative | Game | Based on |
 |:-:|:-:|:-:|---|---|
@@ -145,6 +145,16 @@ FORTE over the three game icons, on black, in [`forte/`](forte). The icons are t
 | <img src="forte/forte-hitmarker.svg" width="200" alt="FORTE over the Allied Assault, Spearhead and Breakthrough icons"> | <img src="forte/forte-hitmarker-transparent.svg" width="200" alt="FORTE over the Allied Assault, Spearhead and Breakthrough icons, transparent icons"> | Hitmarker Normal Bold. |
 | <img src="forte/forte-hitmarker-black.svg" width="200" alt="FORTE over the Allied Assault, Spearhead and Breakthrough icons"> | <img src="forte/forte-hitmarker-black-transparent.svg" width="200" alt="FORTE over the Allied Assault, Spearhead and Breakthrough icons, transparent icons"> | Hitmarker Normal Black. |
 | <img src="forte/forte-cs2.svg" width="200" alt="FORTE over the Allied Assault, Spearhead and Breakthrough icons"> | <img src="forte/forte-cs2-transparent.svg" width="200" alt="FORTE over the Allied Assault, Spearhead and Breakthrough icons, transparent icons"> | Michroma made bolder like the *Counter-Strike 2* lettering, upright. |
+
+## Discord
+
+Server icons for Discord: MOH over RELOADED, in the lockup's Garamond letters, above the three game icons in a row that curves with the circle. Gold (`#B8962E`) on black, 512×512, the size Discord asks for. Everything sits inside the circle Discord crops the icon to, and the lettering is a little heavier than the logo's so it stays readable at 48 px in the server list. Each comes as an SVG and a PNG to upload, in [`discord/`](discord).
+
+| Icon | O | Version |
+|:-:|:-:|---|
+| <img src="discord/mohaa-discord-caps.svg" width="128" alt="Discord icon: MOH over RELOADED above the Spearhead, Allied Assault and Breakthrough icons, gold on black"> | Full size | MOH in capitals. |
+| <img src="discord/mohaa-discord-small-caps.svg" width="128" alt="Discord icon: MoH with a small capital O over RELOADED above the Spearhead, Allied Assault and Breakthrough icons, gold on black"> | 86% | A small capital O. |
+| <img src="discord/mohaa-discord-small-o.svg" width="128" alt="Discord icon: MoH with a small O over RELOADED above the Spearhead, Allied Assault and Breakthrough icons, gold on black"> | 72% | A smaller O, like a lowercase o. |
 
 ## Credits
 
